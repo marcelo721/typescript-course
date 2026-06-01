@@ -1,0 +1,5 @@
+{
+    "windows.zoomLevel": 3.6,
+    "windows.commandCenter": false,
+    "terminal.integrated.defaultProfile.windows": "command  prompt"
+}
